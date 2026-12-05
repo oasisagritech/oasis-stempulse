@@ -1,0 +1,7 @@
+id,part,qty,notes,price_usd
+01,Raspberry Pi Pico or similar microcontroller,1,logger,
+02,Thermocouple or thermistor needle probes,2,one heated, one reference,
+03,Heater wire for one probe,1,drive at the design power,
+04,Constant-current or regulated heater supply,1,stable power matters,
+05,Thermocouple amplifier or ADC,1,resolution of about 0.05 degC wanted,
+06,Radiation shield / insulation wrap,1,reduces sun and wind effects,
