@@ -19,3 +19,6 @@ StemPulse estimates how fast water moves up a plant stem or tree trunk, using tw
 - `dT_max` (the temperature difference at zero flow) must be taken from your own night-time records and drifts with weather.
 
 MIT licence. Author: Hicham Haddad (ORCID 0009-0006-3958-1190), Oasis Agritech. Works offline; no cloud service.
+
+## Cite
+Haddad H. (2026). StemPulse v0.1.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.24876745
