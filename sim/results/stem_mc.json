@@ -1,0 +1,87 @@
+{
+  "note": "Predicted from assumed plant behaviour and sensor errors; not measured.",
+  "runs": 200,
+  "seed": 20261208,
+  "settings": {
+    "differential thermocouple, shielded, no night flow": {
+      "probe": {
+        "resolution_c": 0.01,
+        "offset_u": 0.0,
+        "ntg_amp_c": 0.1,
+        "night_flow": [
+          0.0,
+          0.0
+        ],
+        "dtmax_method": "each night"
+      },
+      "daily_total_bias_pct": -3.977978955840398,
+      "daily_total_mean_abs_error_pct": 4.200663024211279,
+      "daily_total_p90_abs_error_pct": 7.357112042358139,
+      "early_morning_readings_reported_as_zero": 0.0
+    },
+    "two separate thermocouple chips (0.25 degC steps, +-1 degC offset)": {
+      "probe": {
+        "resolution_c": 0.25,
+        "offset_u": 1.0,
+        "ntg_amp_c": 0.1,
+        "night_flow": [
+          0.0,
+          0.0
+        ],
+        "dtmax_method": "each night"
+      },
+      "daily_total_bias_pct": -2.1884260636272876,
+      "daily_total_mean_abs_error_pct": 10.379182423370008,
+      "daily_total_p90_abs_error_pct": 19.86472105718271,
+      "early_morning_readings_reported_as_zero": 0.0001282051282051282
+    },
+    "no radiation shield (1 degC gradient swing)": {
+      "probe": {
+        "resolution_c": 0.01,
+        "offset_u": 0.0,
+        "ntg_amp_c": 1.0,
+        "night_flow": [
+          0.0,
+          0.0
+        ],
+        "dtmax_method": "each night"
+      },
+      "daily_total_bias_pct": -35.374701606481004,
+      "daily_total_mean_abs_error_pct": 35.4694625274879,
+      "daily_total_p90_abs_error_pct": 57.3931536672467,
+      "early_morning_readings_reported_as_zero": 0.007735042735042735
+    },
+    "night flow 0-15% of peak, dT_max from each night": {
+      "probe": {
+        "resolution_c": 0.01,
+        "offset_u": 0.0,
+        "ntg_amp_c": 0.1,
+        "night_flow": [
+          0.0,
+          0.15
+        ],
+        "dtmax_method": "each night"
+      },
+      "daily_total_bias_pct": -37.649851864466626,
+      "daily_total_mean_abs_error_pct": 37.650025581253416,
+      "daily_total_p90_abs_error_pct": 56.76331926452411,
+      "early_morning_readings_reported_as_zero": 0.17
+    },
+    "night flow 0-15% of peak, dT_max = 7-day max": {
+      "probe": {
+        "resolution_c": 0.01,
+        "offset_u": 0.0,
+        "ntg_amp_c": 0.1,
+        "night_flow": [
+          0.0,
+          0.15
+        ],
+        "dtmax_method": "7-day max"
+      },
+      "daily_total_bias_pct": -13.263189378312399,
+      "daily_total_mean_abs_error_pct": 17.63333100552851,
+      "daily_total_p90_abs_error_pct": 35.97632071321643,
+      "early_morning_readings_reported_as_zero": 0.026923076923076925
+    }
+  }
+}

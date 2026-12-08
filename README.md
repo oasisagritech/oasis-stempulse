@@ -12,6 +12,7 @@ StemPulse estimates how fast water moves up a plant stem or tree trunk, using tw
 - `hardware/wiring.md` - how the parts connect
 - `docs/FIELD_PROTOCOL.md` - how to run a first honest test
 - `tests/` - `pytest -q`
+- `sim/` - virtual build: simulated sap flow through the Granier calculation, with findings (`sim/README.md`)
 
 ## Known limits
 - The Granier constants (119e-6 and 1.231) come from the original calibration on woody species. For other species or stems they may be off by a large factor and need a species-specific calibration; treat the output as a relative index until you have one.
