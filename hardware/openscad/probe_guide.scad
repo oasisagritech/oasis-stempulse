@@ -1,5 +1,5 @@
 // StemPulse: drilling guide that keeps two needle probes parallel at a set spacing
-// CAD drafted. Not yet rendered, sliced or printed. Check every dimension against the real part first.
+// CAD drafted. Rendered to STL; not sliced or printed. Check every dimension against the real part first.
 spacing = 100;   // mm between upper (heated) and lower (reference) probe, along the stem
 needle_d = 2;     // mm, measure yours
 guide_h = 15;
