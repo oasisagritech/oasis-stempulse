@@ -1,6 +1,6 @@
 [project]
 name = "oasis-stempulse"
-version = "0.1.0"
+version = "0.2.0"
 description = "Low-cost heated-probe sap flow logger using the Granier thermal dissipation method."
 requires-python = ">=3.9"
 license = {text = "MIT"}

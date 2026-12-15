@@ -3,15 +3,16 @@ cff-version: 1.2.0
 message: If you use this work, please cite it as below.
 type: software
 title: 'StemPulse: low-cost heated-probe sap flow logging with the thermal dissipation method'
-abstract: Two needle probes in a plant stem or tree trunk, one heated and one not, estimate how fast sap
-  is moving using the Granier thermal dissipation method. It is a research prototype; nothing has been
-  built or measured yet, and the output is a relative index until calibrated.
+abstract: StemPulse software prototype for granier calculation and csv export. A simulated 10 °C difference
+  at the 10 °C baseline gave zero flux. A 5 °C difference gave index 1 and the model coefficient. The
+  existing model also ran 50 repeats per setting with seed 20261215. Physical calibration and field validation
+  are pending.
 authors:
 - given-names: Hicham
   family-names: Haddad
   affiliation: Oasis Agritech
   orcid: https://orcid.org/0009-0006-3958-1190
-version: 0.1.0
+version: 0.2.0
 license: MIT
 repository-code: https://github.com/oasisagritech/oasis-stempulse
 url: https://oasisagritech.org/products/stempulse/

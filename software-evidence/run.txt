@@ -1,0 +1,37 @@
+$ python -m pytest -p no:cacheprovider -q -rA
+
+..........                                                               [100%]
+=================================== PASSES ====================================
+_________________________________ test_replay _________________________________
+---------------------------- Captured stdout call -----------------------------
+5 synthetic rows checked after export
+
+=========================== short test summary info ===========================
+PASSED sim/test_replay.py::test_replay
+PASSED sim/test_stem_mc.py::test_shielded_differential_probe_tracks_daily_totals
+PASSED sim/test_stem_mc.py::test_separate_amplifier_chips_add_error
+PASSED sim/test_stem_mc.py::test_sun_on_the_probes_biases_the_day
+PASSED sim/test_stem_mc.py::test_night_flow_makes_each_night_dt_max_underestimate_flow
+PASSED sim/test_stem_mc.py::test_uses_the_kits_own_constants
+PASSED tests/test_core.py::test_no_flow_gives_zero
+PASSED tests/test_core.py::test_known_value
+PASSED tests/test_core.py::test_more_flow_gives_more_flux
+PASSED tests/test_core.py::test_bad_input
+10 passed in 1.11s
+
+$ python sim/replay_export.py ../../evidence/stempulse/synthetic-export.csv
+
+5 synthetic rows checked after export
+
+$ python sim/stem_mc.py --runs 50 --seed 20261215 --output ../../evidence/stempulse/model.json
+
+Daily total sap flux, estimate versus truth (same Granier constants for both)
+  differential thermocouple, shielded, no night flow                 bias   -4.2%   mean |err|   4.4%   p90   7.5%   07:30-09:00 read as zero   0%
+  two separate thermocouple chips (0.25 degC steps, +-1 degC offset) bias   -2.0%   mean |err|  10.1%   p90  18.9%   07:30-09:00 read as zero   0%
+  no radiation shield (1 degC gradient swing)                        bias  -37.4%   mean |err|  37.4%   p90  59.0%   07:30-09:00 read as zero   1%
+  night flow 0-15% of peak, dT_max from each night                   bias  -38.6%   mean |err|  38.6%   p90  57.0%   07:30-09:00 read as zero  18%
+  night flow 0-15% of peak, dT_max = 7-day max                       bias  -14.0%   mean |err|  17.5%   p90  35.1%   07:30-09:00 read as zero   3%
+
+wrote ..\..\evidence\stempulse\model.json
+
+Result: 10 passed
