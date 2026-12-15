@@ -1,10 +1,10 @@
 # StemPulse
 
-**Software prototype (TRL 3)** · Granier calculation and CSV export. [Synthetic checks and limits](SOFTWARE-EVIDENCE.md). Hardware and field performance remain unverified.
+**Concept (TRL 2)** · Granier calculation and CSV export: software checked on synthetic data only ([checks and limits](SOFTWARE-EVIDENCE.md)). No physical build, real data or field trial yet.
 
 StemPulse estimates how fast water moves up a plant stem or tree trunk, using two needle probes (one heated, one not) and the Granier thermal dissipation method. The idea is to see plant water use directly instead of guessing from the weather.
 
-**Stage: research prototype. No physical build, no real data, no field trial yet.** All numbers in the tests are made up to check the arithmetic. Part prices are blank because they have not been checked. Physical print and fit checks are pending.
+**Stage: concept. No physical build, no real data, no field trial yet.** All numbers in the tests are made up to check the arithmetic. Part prices are blank because they have not been checked. The OpenSCAD file has not been rendered, sliced or printed.
 
 ## Contents
 - `src/stempulse/core.py` - the calculation

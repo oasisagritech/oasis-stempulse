@@ -1,6 +1,6 @@
-# StemPulse · software proof of concept
+# StemPulse · software checks
 
-15 December 2026 · Oasis software prototype (TRL 3)
+15 December 2026 · Stage: Concept (TRL 2). These are software checks on synthetic data, not a hardware or field result.
 
 **Tested function** — Granier calculation and CSV export. All inputs are synthetic.
 
