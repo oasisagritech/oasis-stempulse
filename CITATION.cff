@@ -4,7 +4,7 @@ message: If you use this work, please cite it as below.
 type: software
 title: 'StemPulse: low-cost heated-probe sap flow logging with the thermal dissipation method'
 abstract: Two needle probes in a plant stem or tree trunk, one heated and one not, estimate how fast sap
-  is moving using the Granier thermal dissipation method. It is a research prototype; nothing has been
+  is moving using the Granier thermal dissipation method. It is a concept (TRL 2); nothing has been
   built or measured yet, and the output is a relative index until calibrated.
   Version 0.2.0 adds published software checks on synthetic data (SOFTWARE-EVIDENCE.md); the stage is still concept.
 authors:
