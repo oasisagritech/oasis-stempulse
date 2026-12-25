@@ -4,12 +4,12 @@
 
 StemPulse estimates how fast water moves up a plant stem or tree trunk, using two needle probes (one heated, one not) and the Granier thermal dissipation method. The idea is to see plant water use directly instead of guessing from the weather.
 
-**Stage: concept. No physical build, no real data, no field trial yet.** All numbers in the tests are made up to check the arithmetic. Part prices are blank because they have not been checked. The OpenSCAD file has not been rendered, sliced or printed.
+**Stage: concept. No physical build, no real data, no field trial yet.** All numbers in the tests are made up to check the arithmetic. Part prices are given where a source was found; the needle probes, heater wire, heater supply and radiation shield still need a quote. The OpenSCAD file has not been rendered, sliced or printed.
 
 ## Contents
 - `src/stempulse/core.py` - the calculation
 - `src/stempulse/export.py` - writes the shared Oasis export format (checked by [oasis-discovery](https://github.com/oasisagritech/oasis-discovery))
-- `bom/parts_list.csv` - parts, no prices yet
+- `bom/parts_list.csv` - parts, with prices where a source was found
 - `hardware/openscad/probe_guide.scad` - editable mount, CAD drafted only
 - `hardware/wiring.md` - how the parts connect
 - `docs/FIELD_PROTOCOL.md` - how to run a first honest test

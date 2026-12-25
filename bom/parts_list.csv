@@ -1,7 +1,7 @@
-id,part,qty,notes,price_usd
-01,Raspberry Pi Pico or similar microcontroller,1,logger,
-02,Thermocouple or thermistor needle probes,2,one heated, one reference,
-03,Heater wire for one probe,1,drive at the design power,
-04,Constant-current or regulated heater supply,1,stable power matters,
-05,Thermocouple amplifier or ADC,1,resolution of about 0.05 degC wanted,
-06,Radiation shield / insulation wrap,1,reduces sun and wind effects,
+id,part,qty,notes,unit_usd_low,unit_usd_high,source
+01,Raspberry Pi Pico or similar microcontroller,1,logger,5.00,6.00,https://raspberry.tips/en/raspberrypi-infos/raspberry-pi-prices-lifecycle
+02,Thermocouple or thermistor needle probes,2,"one heated, one reference",,,Local electronics shop; needs a quote
+03,Heater wire for one probe,1,drive at the design power,,,Local electronics shop; needs a quote
+04,Constant-current or regulated heater supply,1,stable power matters,,,Local electronics shop; needs a quote
+05,Thermocouple amplifier or ADC,1,resolution of about 0.05 degC wanted; ADS1115 ADC or MAX31856 amplifier,14.95,17.50,https://www.adafruit.com/product/1085
+06,Radiation shield / insulation wrap,1,reduces sun and wind effects,,,Local electronics shop; needs a quote
